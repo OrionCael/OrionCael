@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/OrionCael/OrionCael/edit/main/background.png" width="100%" />
+  <img src="https://github.com/OrionCael/OrionCael/tree/main/background.png" width="100%" />
 </p>
 # Orion Cael
 
