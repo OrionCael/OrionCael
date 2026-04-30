@@ -30,4 +30,4 @@ Most of my work is focused on building things that are:
 
 ## Contact
 
-https://github.com/orioncael
+[github.com/orioncael](https://github.com/OrionCael)
