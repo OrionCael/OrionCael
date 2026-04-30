@@ -1,30 +1,37 @@
 # Orion Cael
 
-Systems. Performance. Simplicity.
+Professional bug creator.
 
 ---
 
-## Work
+## Stack
 
-Designing and building reliable backend systems.
-
----
-
-## Areas
-
-* Distributed systems
-* Infrastructure
-* Performance optimization
+* Java — because someone has to
+* Python — because it's easier
+* Shell — because no one else will
 
 ---
 
-## Notes
+## Daily routine
 
-Most of my work is focused on building things that are:
+1. Write code
+2. Question life
+3. Fix code
+4. Repeat
 
-* simple
-* maintainable
-* fast
+---
+
+## Skills
+
+* Turning simple problems into complex ones
+* Reading error messages (eventually)
+* Googling at high speed
+
+---
+
+## Status
+
+Works on my machine.
 
 ---
 
